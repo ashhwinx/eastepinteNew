@@ -21,7 +21,7 @@ export default function Footer() {
       {/* Background watermark */}
       <img
         src={settings.logo || "/logo.avif"}
-        alt=""
+        alt="East Pointe decorative cabin retreat emblem"
         className="absolute bottom-0 right-0 text-white/5 h-[500px] w-[500px] transform translate-x-1/3 translate-y-1/3 pointer-events-none opacity-5 filter invert"
       />
 

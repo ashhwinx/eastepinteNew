@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://eastpointekc.com/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://eastpointekc.com/Home/LandingImage.avif</image:loc>
+      <image:title>East Pointe Luxury Lake Cabins Near Kansas City</image:title>
+      <image:caption>Scenic view of East Pointe luxury cabin estate nestled on Lake Lafayette in Odessa, Missouri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/13c343096d4220bc58f44d4bd804f5f613f93dd8-1080x720.avif</image:loc>
+      <image:title>Handcrafted Reclaimed Wood Cabin Retreat</image:title>
+      <image:caption>Authentic rustic luxury cabin interior with handcrafted woodwork and modern amenities</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/cabins</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/13c343096d4220bc58f44d4bd804f5f613f93dd8-1080x720.avif</image:loc>
+      <image:title>East Pointe Bayview Cabin - Sleeps 10</image:title>
+      <image:caption>East Pointe Bayview luxury 4-bedroom cabin overlooking Lake Lafayette</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/6cf5a870eb930e1e6c1f38ba71570a007dba6813-1080x720.avif</image:loc>
+      <image:title>Aston Harbor Cabin at East Pointe</image:title>
+      <image:caption>Aston Harbor waterfront cabin with private deck and lake views</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/comfort</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/6cf5a870eb930e1e6c1f38ba71570a007dba6813-1080x720.avif</image:loc>
+      <image:title>Luxury Cabin Amenities at East Pointe</image:title>
+      <image:caption>Chef's kitchen, high-speed WiFi, private fire pits and premium comforts</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/gather</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/e7fbe6123fee00465f25c74dc47d9004280b08a5-500x500-jpg</image:loc>
+      <image:title>Intimate Lakeside Weddings and Reunions at East Pointe</image:title>
+      <image:caption>Communal grounds, lakeside ceremony sites and event venue near Kansas City</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/beyond</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cdn.sanity.io/images/jlknt03a/production/a408b119d3d919212188257c4c2500593aeeae1b-765x685-avif</image:loc>
+      <image:title>Explore Kansas City and Lake Lafayette Nature</image:title>
+      <image:caption>Arrowhead Stadium, Powell Gardens, kayaking and hiking trails near East Pointe</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/family</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://eastpointekc.com/contact</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+</urlset>

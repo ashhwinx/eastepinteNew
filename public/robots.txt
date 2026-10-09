@@ -1,0 +1,42 @@
+# East Pointe — Luxury Lake Cabin Experience
+# https://eastpointekc.com
+# Optimized for Google, Bing, Yahoo & Generative AI Search Engines (GEO)
+
+User-agent: *
+Allow: /
+Disallow: /studio
+Disallow: /studio/
+
+# Explicitly welcome AI Search Crawlers for Generative Search Optimization (Perplexity, ChatGPT, Gemini, Apple)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Canonical XML Sitemap
+Sitemap: https://eastpointekc.com/sitemap.xml

@@ -100,7 +100,7 @@ export default function Cabins() {
                   {hasImages ? (
                     <img
                       src={cabin.images[0]}
-                      alt={cabin.name}
+                      alt={`${cabin.name} — Luxury Lake Cabin at East Pointe near Kansas City`}
                       className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${
                         !isAvailable ? "grayscale-[30%]" : ""
                       }`}
@@ -110,7 +110,7 @@ export default function Cabins() {
                     <div className="w-full h-full relative group-hover:scale-105 transition-transform duration-700">
                       <img
                         src="https://images.unsplash.com/photo-1449156493391-d2cfa28e468b?q=80&w=800"
-                        alt="Coming Soon"
+                        alt={`${cabin.name} — Upcoming Luxury Cabin Addition at East Pointe Lake Lafayette`}
                         className="w-full h-full object-cover grayscale opacity-30 blur-[1px]"
                       />
                       <div className="absolute inset-0 bg-primary/20 backdrop-blur-[2px] flex items-center justify-center p-6">
@@ -160,7 +160,7 @@ export default function Cabins() {
                       >
                         <img
                           src={thumb}
-                          alt=""
+                          alt={`${cabin.name} luxury cabin interior view ${g + 1}`}
                           className={`w-full h-full object-cover transition-all duration-300 ${
                             g === 0 ? "opacity-50" : "opacity-70 group-hover/thumb:opacity-100"
                           }`}

@@ -159,7 +159,7 @@ export default function Navbar() {
         style={{ paddingTop: "100px" }}
       >
         <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
-          <img src="/logo.avif" alt="" className="absolute -bottom-24 -right-24 w-[600px] h-[600px] object-contain opacity-20 filter invert" />
+          <img src="/logo.avif" alt="East Pointe logo watermark" className="absolute -bottom-24 -right-24 w-[600px] h-[600px] object-contain opacity-20 filter invert" />
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-accent rounded-full blur-[150px]" />
         </div>
 

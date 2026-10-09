@@ -37,7 +37,7 @@ export default function ContactSection() {
       {/* Subtle background crest */}
       <img
         src="/logo.avif"
-        alt=""
+        alt="East Pointe Lake Cabin Experience crest emblem"
         className="absolute -bottom-24 -left-24 w-[600px] h-[600px] text-earth/5 pointer-events-none opacity-5"
       />
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />

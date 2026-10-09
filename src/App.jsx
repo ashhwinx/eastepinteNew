@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import Preloader from './components/Preloader';
 import ChatWidget from './components/ChatWidget';
 import DynamicHead from './components/DynamicHead';
+import SEOHead from './components/SEOHead';
 
 // Pages
 import Home from './pages/Home';
@@ -29,7 +30,7 @@ function Layout() {
   return (
     <div className="min-h-screen flex flex-col bg-cream text-stone-900 font-sans selection:bg-accent selection:text-primary overflow-x-hidden w-full max-w-full">
       <Navbar />
-      <main className="flex-grow w-full max-w-full overflow-x-hidden">
+      <main id="main-content" className="flex-grow w-full max-w-full overflow-x-hidden">
         <Outlet />
       </main>
       <Footer />
@@ -46,6 +47,7 @@ export default function App() {
       <DynamicHead />
       {loading && <Preloader onFinish={() => setLoading(false)} />}
       <BrowserRouter>
+        <SEOHead />
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />

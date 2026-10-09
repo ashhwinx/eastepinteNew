@@ -123,7 +123,7 @@ export default function Explore() {
               <div className="absolute top-4 left-4 w-full h-full border-2 border-accent rounded-sm z-0" />
               <img
                 src="/Explore/QuickDrive.avif"
-                alt="Scenic Drive"
+                alt="Scenic Highway Drive from Kansas City to East Pointe Lake Lafayette"
                 className="relative z-10 w-full h-[400px] object-cover rounded-sm shadow-xl"
                 loading="lazy"
               />

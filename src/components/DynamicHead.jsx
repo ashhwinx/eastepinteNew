@@ -5,8 +5,8 @@ export default function DynamicHead() {
   const settings = useSiteSettings();
 
   useEffect(() => {
-    // 1. Update Browser Tab Title
-    if (settings.siteTitle) {
+    // 1. Only set fallback title if none exists yet
+    if (!document.title && settings.siteTitle) {
       document.title = settings.siteTitle;
     }
 
@@ -35,18 +35,7 @@ export default function DynamicHead() {
         document.head.appendChild(link);
       }
     }
-
-    // 3. Update Meta Description
-    if (settings.metaDescription) {
-      let metaDesc = document.querySelector("meta[name='description']");
-      if (!metaDesc) {
-        metaDesc = document.createElement('meta');
-        metaDesc.name = 'description';
-        document.head.appendChild(metaDesc);
-      }
-      metaDesc.setAttribute('content', settings.metaDescription);
-    }
-  }, [settings.siteTitle, settings.favicon, settings.metaDescription]);
+  }, [settings.siteTitle, settings.favicon]);
 
   return null;
 }

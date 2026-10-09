@@ -19,6 +19,8 @@ import {
   Bed
 } from 'lucide-react';
 import ContactSection from '../components/ContactSection';
+import FAQSection from '../components/FAQSection';
+import SeoEditorialGuide from '../components/SeoEditorialGuide';
 import { useHomePage, useTestimonials, resolveImage } from '../data/siteContent';
 import { getIcon } from '../components/iconMap';
 
@@ -214,7 +216,7 @@ export default function Home() {
         ) : (
           <img
             src={resolveImage(hero?.image, "/Home/LandingImage.avif")}
-            alt="East Pointe Luxury Cabins"
+            alt="Luxury lake cabin with stunning views at East Pointe near Kansas City, Missouri"
             className="absolute inset-0 w-full h-full object-cover animate-scale-in"
           />
         )}
@@ -355,7 +357,7 @@ export default function Home() {
           <div className="md:w-1/2">
             <img
               src={resolveImage(immersive?.mapImage, "/Map.avif")}
-              alt="East Pointe Property Grounds Map"
+              alt="Aerial view of East Pointe luxury cabin property and lake grounds at Lake Lafayette, Odessa Missouri"
               className="w-full h-full object-cover block"
               loading="lazy"
             />
@@ -626,6 +628,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 8.5 THE EAST POINTE EDITORIAL GUIDE (SEO TOPICAL AUTHORITY) */}
+      <SeoEditorialGuide />
+
       {/* 9. READY TO ESCAPE? CTA */}
       <section
         className="relative py-40 bg-fixed bg-cover bg-center group"
@@ -661,6 +666,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 9.5 VISIBLE FAQ ACCORDION (MATCHES JSON-LD FAQPAGE SCHEMA) */}
+      <FAQSection />
 
       {/* 10. CONTACT SECTION */}
       <ContactSection />
