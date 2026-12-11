@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail } from 'lucide-react';
+import { Mail, Sparkles } from 'lucide-react';
 import { Instagram, Facebook, Twitter } from './SocialIcons';
+import RealisticPineTree from './RealisticPineTree';
 import { useSiteSettings } from '../data/siteContent';
 
 const navItems = [
@@ -123,8 +124,16 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Interactive Christmas Tree */}
+        <div className="flex justify-end mt-10 -mb-14">
+          <RealisticPineTree
+            className="hidden sm:block w-24 h-32 md:w-28 md:h-36 relative z-20"
+            ariaLabel="Decorated Christmas tree — click for snow swirl and Santa sleigh"
+          />
+        </div>
+
         {/* Bottom Line */}
-        <div className="border-t border-white/10 mt-20 pt-8 flex flex-col md:flex-row justify-between items-start text-sm text-stone-500">
+        <div className="border-t border-white/10 mt-14 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-sm text-stone-500">
           <div>
             <p>
               © {new Date().getFullYear()} {settings.copyrightText}
@@ -136,8 +145,29 @@ export default function Footer() {
               cms
             </Link>
           </div>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('eastpointe:open-gift'))}
+            className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-accent/70 hover:text-accent transition-colors cursor-pointer"
+          >
+            <Sparkles size={13} />
+            <span>Season&apos;s Greetings from Lake Lafayette</span>
+          </button>
         </div>
       </div>
+
+      {/* Subtle Winter Snowdrift */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 1440 70"
+        preserveAspectRatio="none"
+        className="absolute bottom-0 left-0 w-full h-10 md:h-12 pointer-events-none opacity-15"
+      >
+        <path
+          d="M0,40 C240,10 480,65 720,35 C960,5 1200,55 1440,25 L1440,70 L0,70 Z"
+          fill="#FFFFFF"
+        />
+      </svg>
     </footer>
   );
 }

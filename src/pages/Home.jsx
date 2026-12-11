@@ -21,6 +21,7 @@ import {
 import ContactSection from '../components/ContactSection';
 import FAQSection from '../components/FAQSection';
 import SeoEditorialGuide from '../components/SeoEditorialGuide';
+import RealisticPineTree from '../components/RealisticPineTree';
 import { useHomePage, useTestimonials, resolveImage } from '../data/siteContent';
 import { getIcon } from '../components/iconMap';
 
@@ -229,9 +230,58 @@ export default function Home() {
               {hero.badge}
             </span>
           )}
-          <h1 className="text-5xl md:text-8xl font-serif font-bold mb-6 tracking-tight drop-shadow-lg">
-            {hero?.title || "East Pointe"}
-          </h1>
+          <div className="relative inline-block">
+            {/* Realistic Shaded Plush Santa Hat perched on the Hero Headline */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 96 76"
+              fill="none"
+              className="absolute -top-6 -left-4 sm:-top-8 sm:-left-6 md:-top-12 md:-left-8 w-12 h-10 sm:w-16 sm:h-14 md:w-24 md:h-20 -rotate-12 pointer-events-none z-20 drop-shadow-[0_6px_12px_rgba(0,0,0,0.35)]"
+            >
+              <defs>
+                <linearGradient id="ep-hero-hat-velvet" x1="16" y1="12" x2="72" y2="54" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#EF4444" />
+                  <stop offset="48%" stopColor="#DC2626" />
+                  <stop offset="100%" stopColor="#7F1D1D" />
+                </linearGradient>
+                <radialGradient id="ep-hero-hat-fur" cx="45%" cy="35%" r="65%">
+                  <stop offset="0%" stopColor="#FFFFFF" />
+                  <stop offset="75%" stopColor="#F5F0E6" />
+                  <stop offset="100%" stopColor="#D4C5B0" />
+                </radialGradient>
+              </defs>
+              <path
+                d="M14 54C16 26 38 10 66 14C76 15.5 82 22 83 30L64 54H14Z"
+                fill="url(#ep-hero-hat-velvet)"
+              />
+              <path
+                d="M24 46C28 28 42 18 59 19C50 23 39 33 34 48L24 46Z"
+                fill="#FCA5A5"
+                opacity="0.32"
+              />
+              <path
+                d="M54 22C63 23 68 29 66 37"
+                stroke="#7F1D1D"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                opacity="0.55"
+              />
+              <circle cx="83" cy="31" r="8.5" fill="url(#ep-hero-hat-fur)" stroke="#D4C5B0" strokeWidth="1" />
+              <rect
+                x="9"
+                y="49"
+                width="60"
+                height="16"
+                rx="8"
+                fill="url(#ep-hero-hat-fur)"
+                stroke="#D4C5B0"
+                strokeWidth="1.2"
+              />
+            </svg>
+            <h1 className="text-5xl md:text-8xl font-serif font-bold mb-6 tracking-tight drop-shadow-lg">
+              {hero?.title || "East Pointe"}
+            </h1>
+          </div>
           <p className="text-xl md:text-2xl font-light tracking-widest text-stone-100 drop-shadow-md max-w-2xl mx-auto uppercase">
             {hero?.subtitle || "Lake Cabin Experience"}
           </p>
@@ -248,6 +298,53 @@ export default function Home() {
         <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
           <ChevronDown className="text-white/80 w-10 h-10" strokeWidth={1} />
         </div>
+
+        {/* Realistic Botanical Winter Pine Trees + Hidden Gift Easter Egg */}
+        <div className="hidden sm:flex items-end gap-2 absolute bottom-0 left-16 md:left-24 z-20">
+          <RealisticPineTree className="w-24 h-32 md:w-36 md:h-48" />
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('eastpointe:open-gift'))}
+            aria-label="Open East Pointe secret Christmas gift"
+            className="mb-1 cursor-pointer group focus:outline-none transition-transform duration-300 hover:-translate-y-1"
+          >
+            <svg
+              width="42"
+              height="42"
+              viewBox="0 0 42 42"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-8 h-8 md:w-10 md:h-10 drop-shadow-md"
+            >
+              <defs>
+                <linearGradient id="ep-gift-box-red" x1="6" y1="14" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#EF4444" />
+                  <stop offset="100%" stopColor="#991B1B" />
+                </linearGradient>
+                <linearGradient id="ep-gift-ribbon-gold" x1="16" y1="8" x2="26" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#FEF08A" />
+                  <stop offset="100%" stopColor="#D97706" />
+                </linearGradient>
+              </defs>
+              <ellipse cx="21" cy="39" rx="16" ry="3" fill="#2C1E1A" opacity="0.45" />
+              <rect x="6" y="17" width="30" height="21" rx="2.5" fill="url(#ep-gift-box-red)" />
+              <rect x="4" y="12" width="34" height="6.5" rx="2" fill="#DC2626" stroke="#991B1B" strokeWidth="0.6" />
+              <rect x="18.5" y="12" width="5" height="26" fill="url(#ep-gift-ribbon-gold)" />
+              <rect x="6" y="24" width="30" height="4.5" fill="url(#ep-gift-ribbon-gold)" />
+              <path
+                d="M21 12C17 6 11 7 13 11.5C14.5 13 18.5 12.5 21 12ZM21 12C25 6 31 7 29 11.5C27.5 13 23.5 12.5 21 12Z"
+                fill="#FBBF24"
+                stroke="#B45309"
+                strokeWidth="0.8"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <RealisticPineTree
+          className="hidden sm:block absolute bottom-0 right-16 md:right-24 z-20 w-24 h-32 md:w-32 md:h-44"
+          ariaLabel="Snowy Christmas spruce — click for a holiday surprise"
+        />
       </div>
 
       {/* 2. OUR PHILOSOPHY */}

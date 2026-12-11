@@ -6,6 +6,7 @@ import Preloader from './components/Preloader';
 import ChatWidget from './components/ChatWidget';
 import DynamicHead from './components/DynamicHead';
 import SEOHead from './components/SEOHead';
+import HolidayAtmosphere from './components/HolidayAtmosphere';
 
 // Pages
 import Home from './pages/Home';
@@ -19,7 +20,7 @@ import { SanityProvider } from './sanity/SanityContext';
 
 const Studio = React.lazy(() => import('./pages/Studio'));
 
-function Layout() {
+function Layout({ ready }) {
   const location = useLocation();
   const isStudio = location.pathname.startsWith('/studio');
 
@@ -29,6 +30,7 @@ function Layout() {
 
   return (
     <div className="min-h-screen flex flex-col bg-cream text-stone-900 font-sans selection:bg-accent selection:text-primary overflow-x-hidden w-full max-w-full">
+      <HolidayAtmosphere ready={ready} />
       <Navbar />
       <main id="main-content" className="flex-grow w-full max-w-full overflow-x-hidden">
         <Outlet />
@@ -49,7 +51,7 @@ export default function App() {
       <BrowserRouter>
         <SEOHead />
         <Routes>
-          <Route path="/" element={<Layout />}>
+          <Route path="/" element={<Layout ready={!loading} />}>
             <Route index element={<Home />} />
             <Route path="cabins" element={<Cabins />} />
             <Route path="comfort" element={<Amenities />} />
