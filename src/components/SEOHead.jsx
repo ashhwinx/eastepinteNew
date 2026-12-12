@@ -8,9 +8,9 @@ const SITE_NAME = 'East Pointe';
 // Per-page SEO configuration with rich, keyword-targeted content
 const PAGE_SEO = {
   '/': {
-    title: 'East Pointe | Luxury Lake Cabins Near Kansas City, Missouri – Book Your Lakeside Getaway',
-    description: 'East Pointe offers luxury lake cabin rentals at Lake Lafayette near Kansas City, MO. Rustic elegance in Odessa, Missouri — perfect for family vacations, romantic getaways, weddings, reunions & weekend escapes. 8 unique cabins, lake views, fishing, fire pits. Book your cabin today!',
-    keywords: 'lake cabin rental Kansas City, luxury cabin Missouri, Lake Lafayette cabin, Odessa MO cabin rental, lakeside getaway Kansas City, East Pointe cabins, family cabin retreat, lake house rental MO, weekend getaway KC, rustic luxury cabin, fishing cabin Missouri, lake cabin experience, East Pointe KC, cabin with lake view, romantic cabin getaway, Missouri cabin vacation, cabin near Arrowhead Stadium, cabin near Kauffman Stadium, pet friendly cabin Missouri',
+    title: 'East Pointe | Authentic Lake Cabin Experience Near Kansas City, Missouri – Book Your Lakeside Getaway',
+    description: 'East Pointe offers an authentic lake cabin experience at Lake Lafayette near Kansas City, MO. Rustic elegance in Odessa, Missouri — perfect for family vacations, romantic getaways, weddings, reunions & weekend escapes. 8 unique cabins, lake views, fishing, fire pits. Book your cabin today!',
+    keywords: 'lake cabin rental Kansas City, authentic lake cabin experience, Lake Lafayette cabin, Odessa MO cabin rental, lakeside getaway Kansas City, East Pointe cabins, family cabin retreat, lake house rental MO, weekend getaway KC, rustic cabin, fishing cabin Missouri, East Pointe KC, cabin with lake view, romantic cabin getaway, Missouri cabin vacation, cabin near Arrowhead Stadium, cabin near Kauffman Stadium, pet friendly cabin Missouri',
     ogType: 'website',
     // FAQ schema for home page — these show as expandable Q&A in Google results
     faq: [
@@ -152,7 +152,7 @@ const PAGE_SEO = {
   },
   '/contact': {
     title: 'Contact East Pointe | Book Your Lake Cabin – Call (816) 255-8683',
-    description: 'Contact East Pointe to book your luxury lake cabin near Kansas City! Call (816) 255-8683, email nick@eastpointekc.com, or fill out our form. Located at Lake Lafayette, Odessa, MO 64076. Open year-round!',
+    description: 'Contact East Pointe to book your authentic lake cabin experience near Kansas City! Call (816) 255-8683, email nick@eastpointekc.com, or fill out our form. Located at Lake Lafayette, Odessa, MO 64076. Open year-round!',
     keywords: 'contact East Pointe, book cabin Kansas City, East Pointe phone number, cabin reservation Missouri, East Pointe email, East Pointe address, lake cabin booking, cabin inquiry KC, East Pointe reservations',
     ogType: 'website',
   },

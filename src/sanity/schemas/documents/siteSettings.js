@@ -5,11 +5,11 @@ export default defineType({
   title: 'Site Settings & Brand',
   type: 'document',
   initialValue: {
-    siteTitle: 'East Pointe | Lake Cabin Experience',
+    siteTitle: 'East Pointe | Authentic Lake Cabin Experience',
     siteName: 'East Pointe',
-    tagline: 'Lake Cabin Experience',
+    tagline: 'Authentic Lake Cabin Experience',
     metaDescription:
-      'East Pointe: Luxury lake cabin experience and community nestled in nature near Kansas City. Book your perfect getaway today.',
+      'East Pointe: Authentic lake cabin experience and community nestled in nature near Kansas City. Book your perfect getaway today.',
     email: 'nick@eastpointekc.com',
     phone: '+1 (816) 255-8683',
     phoneLink: 'tel:+18162558683',
